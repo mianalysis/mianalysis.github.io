@@ -35,6 +35,7 @@ import GuideLayout from '@/layouts/GuideLayout.astro';
       </p>
 
       <TerminalSnippet
+        client:load
         linux={`
 # Downloading the latest copy of Fiji for 64-bit Linux 
 wget https://downloads.imagej.net/fiji/latest/fiji-linux64.zip
@@ -86,6 +87,7 @@ cd .\fiji-win64\Fiji.app
       </p>
 
       <TerminalSnippet
+        client:load
         linux={`
 # Marking MIA and IJPB-plugins for installation
 ./ImageJ-linux64 --headless --update add-update-site MIA https://sites.imagej.net/ModularImageAnalysis/
@@ -126,6 +128,7 @@ cd .\fiji-win64\Fiji.app
       </p>
 
       <TerminalSnippet
+        client:load
         linux={`
 # (Optional) Download example workflow to user folder
 wget https://github.com/mianalysis/mia-examples/archive/refs/tags/v1.0.6.zip -O ~/HeadlessExample.zip
